@@ -1,0 +1,274 @@
+date,country,channel,text
+2026-10-19,US,web,Got 500 error on the support page
+2026-10-19,IN,web,로그인이 계속 풀려요
+2026-10-19,US,web,결제 단계에서 오류가 나요
+2026-10-19,KR,web,Cannot log in after password reset
+2026-10-19,AU,app,배송 조회가 안 돼요
+2026-10-19,KR,app,로그인이 계속 풀려요
+2026-10-19,US,app,Images are broken on the compare page
+2026-10-19,IN,web,Order button not working on cart page
+2026-10-19,KR,app,Payment failed at checkout with my card
+2026-10-20,AU,app,Product page shows a blank screen
+2026-10-20,IN,web,Where is my delivery? Tracking not updated
+2026-10-20,AU,app,상품 상세 페이지가 깨짐
+2026-10-20,KR,app,Payment failed at checkout with my card
+2026-10-20,UK,app,Cannot log in after password reset
+2026-10-20,IN,web,Payment failed at checkout with my card
+2026-10-21,UK,web,Order button not working on cart page
+2026-10-21,CA,web,Where is my delivery? Tracking not updated
+2026-10-21,US,web,Please add more colors
+2026-10-21,AU,web,로그인이 계속 풀려요
+2026-10-21,MX,web,상품 상세 페이지가 깨짐
+2026-10-21,AU,app,Cannot log in after password reset
+2026-10-22,AU,app,Where is my delivery? Tracking not updated
+2026-10-22,CA,web,Love the new design
+2026-10-22,UK,web,How do I contact the store?
+2026-10-22,US,web,Love the new design
+2026-10-23,MX,web,Shipping date changed without notice
+2026-10-23,US,app,Where is my delivery? Tracking not updated
+2026-10-23,AU,app,Order button not working on cart page
+2026-10-23,MX,app,Product page shows a blank screen
+2026-10-23,UK,app,배송 조회가 안 돼요
+2026-10-24,AU,web,배송 조회가 안 돼요
+2026-10-24,KR,app,Got 500 error on the support page
+2026-10-24,AU,app,Order button not working on cart page
+2026-10-24,AU,app,상품 상세 페이지가 깨짐
+2026-10-24,AU,web,Order button not working on cart page
+2026-10-25,KR,web,Where is my delivery? Tracking not updated
+2026-10-25,CA,app,Payment failed at checkout with my card
+2026-10-25,AU,app,로그인이 계속 풀려요
+2026-10-25,UK,web,Please add more colors
+2026-10-25,KR,web,Got 500 error on the support page
+2026-10-25,CA,app,Discount shown on banner differs from cart
+2026-10-25,IN,web,로그인이 계속 풀려요
+2026-10-25,US,web,Where is my delivery? Tracking not updated
+2026-10-26,MX,app,Checkout page keeps loading after I click pay
+2026-10-26,KR,web,Love the new design
+2026-10-26,AU,web,Images are broken on the compare page
+2026-10-27,KR,app,Cannot log in after password reset
+2026-10-27,US,web,결제 단계에서 오류가 나요
+2026-10-27,AU,app,Got 500 error on the support page
+2026-10-27,MX,web,Where is my delivery? Tracking not updated
+2026-10-27,AU,web,결제 단계에서 오류가 나요
+2026-10-28,KR,web,Got 500 error on the support page
+2026-10-28,UK,app,Payment failed at checkout with my card
+2026-10-28,CA,web,Please add more colors
+2026-10-28,AU,web,Coupon code is not applied to the price
+2026-10-28,US,web,Images are broken on the compare page
+2026-10-29,CA,app,Checkout page keeps loading after I click pay
+2026-10-29,UK,web,Checkout page keeps loading after I click pay
+2026-10-29,CA,app,Coupon code is not applied to the price
+2026-10-30,IN,app,Where is my delivery? Tracking not updated
+2026-10-30,MX,web,Checkout page keeps loading after I click pay
+2026-10-30,KR,web,Where is my delivery? Tracking not updated
+2026-10-30,MX,web,Payment failed at checkout with my card
+2026-10-30,UK,web,Payment failed at checkout with my card
+2026-10-30,IN,app,Images are broken on the compare page
+2026-10-30,US,web,배송 조회가 안 돼요
+2026-10-31,US,web,Cannot log in after password reset
+2026-10-31,AU,app,Got 500 error on the support page
+2026-10-31,KR,web,Shipping date changed without notice
+2026-10-31,CA,web,결제 단계에서 오류가 나요
+2026-10-31,AU,app,상품 상세 페이지가 깨짐
+2026-10-31,CA,web,쿠폰 할인이 적용 안돼
+2026-10-31,CA,web,쿠폰 할인이 적용 안돼
+2026-10-31,MX,web,Cannot log in after password reset
+2026-10-31,UK,web,결제 단계에서 오류가 나요
+2026-10-31,CA,app,Order button not working on cart page
+2026-11-01,MX,web,Coupon code is not applied to the price
+2026-11-01,IN,web,Coupon code is not applied to the price
+2026-11-01,UK,web,Please add more colors
+2026-11-01,US,web,상품 상세 페이지가 깨짐
+2026-11-01,CA,app,Shipping date changed without notice
+2026-11-01,US,web,How do I contact the store?
+2026-11-01,KR,web,Images are broken on the compare page
+2026-11-01,MX,web,Coupon code is not applied to the price
+2026-11-01,KR,web,Discount shown on banner differs from cart
+2026-11-01,AU,web,상품 상세 페이지가 깨짐
+2026-11-01,MX,web,Love the new design
+2026-11-02,AU,app,Payment failed at checkout with my card
+2026-11-02,CA,app,Payment failed at checkout with my card
+2026-11-02,KR,web,Payment failed at checkout with my card
+2026-11-03,MX,app,결제 단계에서 오류가 나요
+2026-11-03,US,web,Coupon code is not applied to the price
+2026-11-03,UK,web,Cannot log in after password reset
+2026-11-03,UK,app,Coupon code is not applied to the price
+2026-11-03,AU,app,Account page asks me to sign in again and again
+2026-11-03,KR,app,Checkout page keeps loading after I click pay
+2026-11-03,MX,web,Order button not working on cart page
+2026-11-03,IN,web,Discount shown on banner differs from cart
+2026-11-03,KR,web,How do I contact the store?
+2026-11-03,MX,web,Order button not working on cart page
+2026-11-04,UK,app,Payment failed at checkout with my card
+2026-11-04,IN,app,배송 조회가 안 돼요
+2026-11-04,MX,web,배송 조회가 안 돼요
+2026-11-04,CA,app,Product page shows a blank screen
+2026-11-04,CA,app,Checkout page keeps loading after I click pay
+2026-11-04,UK,app,결제 단계에서 오류가 나요
+2026-11-04,KR,app,Cannot log in after password reset
+2026-11-05,CA,app,Checkout page keeps loading after I click pay
+2026-11-05,AU,app,Got 500 error on the support page
+2026-11-05,CA,app,Checkout page keeps loading after I click pay
+2026-11-05,MX,web,Checkout page keeps loading after I click pay
+2026-11-05,CA,app,Images are broken on the compare page
+2026-11-05,US,web,Discount shown on banner differs from cart
+2026-11-06,US,app,배송 조회가 안 돼요
+2026-11-06,KR,web,Please add more colors
+2026-11-07,KR,app,Cannot log in after password reset
+2026-11-07,CA,app,Product page shows a blank screen
+2026-11-07,MX,web,결제 단계에서 오류가 나요
+2026-11-07,UK,app,로그인이 계속 풀려요
+2026-11-07,IN,web,상품 상세 페이지가 깨짐
+2026-11-07,IN,app,Discount shown on banner differs from cart
+2026-11-07,IN,app,배송 조회가 안 돼요
+2026-11-07,IN,web,Account page asks me to sign in again and again
+2026-11-07,KR,app,Got 500 error on the support page
+2026-11-07,US,web,배송 조회가 안 돼요
+2026-11-08,CA,app,쿠폰 할인이 적용 안돼
+2026-11-08,IN,web,Account page asks me to sign in again and again
+2026-11-08,US,app,Images are broken on the compare page
+2026-11-08,IN,app,Checkout page keeps loading after I click pay
+2026-11-08,UK,app,Coupon code is not applied to the price
+2026-11-08,US,app,Cannot log in after password reset
+2026-11-08,MX,app,Payment failed at checkout with my card
+2026-11-08,IN,app,Discount shown on banner differs from cart
+2026-11-08,MX,web,Product page shows a blank screen
+2026-11-09,UK,app,Please add more colors
+2026-11-09,IN,app,Order button not working on cart page
+2026-11-09,CA,app,Payment failed at checkout with my card
+2026-11-09,UK,web,배송 조회가 안 돼요
+2026-11-09,UK,web,How do I contact the store?
+2026-11-09,IN,web,Where is my delivery? Tracking not updated
+2026-11-09,US,web,Discount shown on banner differs from cart
+2026-11-10,CA,web,쿠폰 할인이 적용 안돼
+2026-11-10,US,web,Love the new design
+2026-11-10,AU,app,Checkout page keeps loading after I click pay
+2026-11-10,AU,app,로그인이 계속 풀려요
+2026-11-10,CA,web,Checkout page keeps loading after I click pay
+2026-11-10,AU,web,결제 단계에서 오류가 나요
+2026-11-11,IN,app,Checkout page keeps loading after I click pay
+2026-11-11,KR,web,배송 조회가 안 돼요
+2026-11-11,IN,app,쿠폰 할인이 적용 안돼
+2026-11-11,MX,app,Shipping date changed without notice
+2026-11-11,CA,web,Cannot log in after password reset
+2026-11-11,US,web,Where is my delivery? Tracking not updated
+2026-11-11,UK,app,Coupon code is not applied to the price
+2026-11-11,AU,web,Where is my delivery? Tracking not updated
+2026-11-11,AU,app,Checkout page keeps loading after I click pay
+2026-11-12,IN,app,결제 단계에서 오류가 나요
+2026-11-12,KR,web,Where is my delivery? Tracking not updated
+2026-11-12,AU,web,Images are broken on the compare page
+2026-11-12,CA,app,Payment failed at checkout with my card
+2026-11-12,MX,app,Shipping date changed without notice
+2026-11-12,MX,web,쿠폰 할인이 적용 안돼
+2026-11-12,CA,app,Images are broken on the compare page
+2026-11-13,AU,app,Product page shows a blank screen
+2026-11-13,CA,app,How do I contact the store?
+2026-11-13,IN,web,쿠폰 할인이 적용 안돼
+2026-11-13,US,web,Payment failed at checkout with my card
+2026-11-14,KR,app,How do I contact the store?
+2026-11-14,CA,web,How do I contact the store?
+2026-11-14,IN,web,Images are broken on the compare page
+2026-11-14,IN,app,Images are broken on the compare page
+2026-11-15,MX,web,Discount shown on banner differs from cart
+2026-11-15,AU,app,Account page asks me to sign in again and again
+2026-11-15,US,app,Discount shown on banner differs from cart
+2026-11-15,CA,web,Checkout page keeps loading after I click pay
+2026-11-15,CA,app,결제 단계에서 오류가 나요
+2026-11-15,MX,web,Where is my delivery? Tracking not updated
+2026-11-16,MX,app,결제 단계에서 오류가 나요
+2026-11-17,AU,web,결제 단계에서 오류가 나요
+2026-11-17,CA,web,Discount shown on banner differs from cart
+2026-11-17,MX,app,배송 조회가 안 돼요
+2026-11-17,IN,app,Love the new design
+2026-11-17,US,app,Please add more colors
+2026-11-18,IN,app,상품 상세 페이지가 깨짐
+2026-11-18,CA,web,Got 500 error on the support page
+2026-11-18,US,app,Product page shows a blank screen
+2026-11-18,IN,app,Checkout page keeps loading after I click pay
+2026-11-18,US,web,결제 단계에서 오류가 나요
+2026-11-18,CA,app,Discount shown on banner differs from cart
+2026-11-18,IN,app,로그인이 계속 풀려요
+2026-11-19,AU,app,로그인이 계속 풀려요
+2026-11-19,CA,web,로그인이 계속 풀려요
+2026-11-19,KR,app,Shipping date changed without notice
+2026-11-19,CA,app,로그인이 계속 풀려요
+2026-11-19,MX,app,Coupon code is not applied to the price
+2026-11-19,US,app,쿠폰 할인이 적용 안돼
+2026-11-19,US,web,Checkout page keeps loading after I click pay
+2026-11-19,US,web,Discount shown on banner differs from cart
+2026-11-19,CA,web,Shipping date changed without notice
+2026-11-19,KR,app,Payment failed at checkout with my card
+2026-11-20,US,app,Coupon code is not applied to the price
+2026-11-20,MX,app,Where is my delivery? Tracking not updated
+2026-11-20,KR,web,How do I contact the store?
+2026-11-20,US,app,Payment failed at checkout with my card
+2026-11-20,UK,app,Order button not working on cart page
+2026-11-20,AU,web,Love the new design
+2026-11-20,CA,web,Please add more colors
+2026-11-20,CA,web,Checkout page keeps loading after I click pay
+2026-11-20,MX,web,Order button not working on cart page
+2026-11-20,KR,app,Order button not working on cart page
+2026-11-20,UK,web,Account page asks me to sign in again and again
+2026-11-21,MX,app,상품 상세 페이지가 깨짐
+2026-11-21,MX,web,Cannot log in after password reset
+2026-11-21,UK,app,Coupon code is not applied to the price
+2026-11-21,MX,web,Images are broken on the compare page
+2026-11-21,AU,app,Order button not working on cart page
+2026-11-21,IN,web,Love the new design
+2026-11-21,CA,app,Please add more colors
+2026-11-22,KR,web,Shipping date changed without notice
+2026-11-22,MX,web,Account page asks me to sign in again and again
+2026-11-22,US,app,Payment failed at checkout with my card
+2026-11-22,KR,app,Images are broken on the compare page
+2026-11-22,IN,app,Where is my delivery? Tracking not updated
+2026-11-22,MX,app,로그인이 계속 풀려요
+2026-11-22,IN,app,Discount shown on banner differs from cart
+2026-11-22,MX,web,배송 조회가 안 돼요
+2026-11-23,CA,web,Discount shown on banner differs from cart
+2026-11-23,US,web,How do I contact the store?
+2026-11-23,UK,app,Payment failed at checkout with my card
+2026-11-23,US,app,Shipping date changed without notice
+2026-11-23,MX,app,Payment failed at checkout with my card
+2026-11-23,KR,web,로그인이 계속 풀려요
+2026-11-24,AU,web,쿠폰 할인이 적용 안돼
+2026-11-24,KR,web,How do I contact the store?
+2026-11-24,US,web,결제 단계에서 오류가 나요
+2026-11-24,KR,app,Payment failed at checkout with my card
+2026-11-24,US,app,Payment failed at checkout with my card
+2026-11-24,UK,web,Coupon code is not applied to the price
+2026-11-24,KR,web,결제 단계에서 오류가 나요
+2026-11-24,UK,app,Coupon code is not applied to the price
+2026-11-24,MX,app,Checkout page keeps loading after I click pay
+2026-11-25,IN,app,결제 단계에서 오류가 나요
+2026-11-25,KR,web,쿠폰 할인이 적용 안돼
+2026-11-25,AU,web,Payment failed at checkout with my card
+2026-11-25,AU,app,Coupon code is not applied to the price
+2026-11-25,KR,app,Discount shown on banner differs from cart
+2026-11-25,KR,web,Discount shown on banner differs from cart
+2026-11-25,US,web,Discount shown on banner differs from cart
+2026-11-25,US,app,Order button not working on cart page
+2026-11-25,IN,app,Love the new design
+2026-11-25,IN,web,Coupon code is not applied to the price
+2026-11-26,KR,app,Where is my delivery? Tracking not updated
+2026-11-26,AU,app,로그인이 계속 풀려요
+2026-11-26,CA,app,Order button not working on cart page
+2026-11-26,MX,app,쿠폰 할인이 적용 안돼
+2026-11-26,IN,web,로그인이 계속 풀려요
+2026-11-27,CA,web,Payment failed at checkout with my card
+2026-11-27,UK,web,Coupon code is not applied to the price
+2026-11-27,AU,app,Checkout page keeps loading after I click pay
+2026-11-27,CA,app,How do I contact the store?
+2026-11-28,US,app,Discount shown on banner differs from cart
+2026-11-28,AU,app,Checkout page keeps loading after I click pay
+2026-11-28,US,app,쿠폰 할인이 적용 안돼
+2026-11-28,AU,web,Where is my delivery? Tracking not updated
+2026-11-28,US,app,Checkout page keeps loading after I click pay
+2026-11-29,AU,app,결제 단계에서 오류가 나요
+2026-11-29,AU,web,Checkout page keeps loading after I click pay
+2026-11-29,AU,web,Payment failed at checkout with my card
+2026-11-29,IN,app,결제 단계에서 오류가 나요
+2026-11-29,US,web,Payment failed at checkout with my card
+2026-11-29,UK,app,Payment failed at checkout with my card
+2026-11-29,KR,app,Checkout page keeps loading after I click pay
+2026-11-29,IN,web,Shipping date changed without notice

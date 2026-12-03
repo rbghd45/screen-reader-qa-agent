@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JobBoard Lite</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>JobBoard Lite</h1>
+    <p id="welcome" class="welcome" hidden></p>
+  </header>
+
+  <main>
+    <section id="login-section" aria-labelledby="login-title" class="panel">
+      <h2 id="login-title">로그인</h2>
+      <form id="login-form" novalidate>
+        <label for="login-email">이메일</label>
+        <input id="login-email" name="email" type="email" autocomplete="username">
+        <label for="login-password">비밀번호</label>
+        <input id="login-password" name="password" type="password" autocomplete="current-password">
+        <button type="submit" id="login-submit">로그인</button>
+        <p id="login-error" class="error" role="alert"></p>
+      </form>
+    </section>
+
+    <section aria-labelledby="search-title" class="panel">
+      <h2 id="search-title">채용 공고 검색</h2>
+      <form id="search-form" role="search">
+        <label for="search-input">검색어</label>
+        <input id="search-input" name="q" type="search" placeholder="직무 또는 회사명">
+        <label for="category-select">직무</label>
+        <select id="category-select" name="category">
+          <option value="ALL">전체</option>
+          <option value="QA">QA</option>
+          <option value="CS">CS/CX</option>
+          <option value="PM">기획</option>
+        </select>
+        <button type="submit" id="search-submit">검색</button>
+      </form>
+      <p id="result-count" aria-live="polite"></p>
+      <ul id="job-list" class="job-list"></ul>
+    </section>
+  </main>
+
+  <dialog id="apply-dialog" aria-labelledby="apply-title">
+    <form id="apply-form" novalidate>
+      <div class="dialog-head">
+        <h2 id="apply-title">지원하기</h2>
+        <!-- BUG-002: 아이콘 버튼에 접근 가능한 이름(aria-label)이 없어 스크린리더가 "버튼"으로만 읽는다 -->
+        <button type="button" id="apply-close" class="icon-btn"><span aria-hidden="true">×</span></button>
+      </div>
+      <p id="apply-job" class="muted"></p>
+      <label for="apply-name">이름</label>
+      <input id="apply-name" name="name" autocomplete="name">
+      <label for="apply-email">이메일</label>
+      <input id="apply-email" name="email" type="email" autocomplete="email">
+      <label for="apply-phone">휴대폰 번호</label>
+      <input id="apply-phone" name="phone" type="tel" placeholder="010-0000-0000" autocomplete="tel">
+      <label class="check"><input id="apply-consent" name="consent" type="checkbox"> 개인정보 수집 및 이용에 동의합니다</label>
+      <ul id="apply-errors" class="error" role="alert"></ul>
+      <button type="submit" id="apply-submit">지원서 제출</button>
+    </form>
+  </dialog>
+
+  <p id="toast" class="toast" role="status" hidden></p>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+# 화면을 보지 않는 사용자의 과제 시나리오
+# 사람이 읽을 수 있는 말로만 적는다. CSS 선택자, 좌표 없음.
+# budget: 이 과제를 끝내는 데 허용하는 최대 스와이프 수 (사용자 피로도 기준)
+#   기준: 결함이 없는 버전의 실측 스와이프 수 x 1.2를 5 단위로 올림. 이보다 길면 같은 일을 하는데
+#   20% 넘게 더 헤매야 한다는 뜻이라 실패로 본다.
+
+tasks:
+  - id: SR-01
+    title: 검색해서 원하는 공고에 지원하기
+    budget: 25
+    steps:
+      - go_to: {role: searchbox, name: 검색어}
+      - type: 누리랩스
+      - go_to: {role: button, name: 검색}
+      - tap: true
+      - hear: 검색 결과 2건
+      - go_to: {role: button, name: AI 서비스 QA 지원하기}
+      - tap: true
+      - focus_on: {role: textbox, name: 이름}
+      - type: 황규홍
+      - go_to: {role: textbox, name: 이메일}
+      - type: sr01@example.com
+      - go_to: {role: textbox, name: 휴대폰 번호}
+      - type: 010-1111-2222
+      - go_to: {role: checkbox, name: 개인정보}
+      - tap: true
+      - check: 선택됨
+      - go_to: {role: button, name: 지원서 제출}
+      - tap: true
+      - hear: 지원이 완료되었습니다
+
+  - id: SR-02
+    title: 공고 두 개에 연달아 지원하기 (지원 직후 다음 공고로 이동)
+    budget: 30
+    steps:
+      - go_to: {role: button, name: 웹/앱 QA 엔지니어 지원하기}
+      - tap: true
+      - type: 황규홍
+      - go_to: {role: textbox, name: 이메일}
+      - type: sr02@example.com
+      - go_to: {role: textbox, name: 휴대폰 번호}
+      - type: 010-3333-4444
+      - go_to: {role: checkbox, name: 개인정보}
+      - tap: true
+      - go_to: {role: button, name: 지원서 제출}
+      - tap: true
+      - hear: 지원이 완료되었습니다
+      # 바로 아래 공고에 이어서 지원
+      - go_to: {role: button, name: SW 테스트 엔지니어 (모바일) 지원하기}
+      - tap: true
+      - focus_on: {role: textbox, name: 이름}
+
+  - id: SR-03
+    title: 관심 공고로 저장하기
+    budget: 25
+    steps:
+      - go_to: {role: button, name: AI 서비스 QA 관심 공고}
+      - tap: true
+      - check: 켜짐
+
+  - id: SR-04
+    title: 지원 창을 열었다가 닫기
+    budget: 45
+    steps:
+      - go_to: {role: button, name: CX 운영 매니저 지원하기}
+      - tap: true
+      - go_to: {role: button, name: 닫기}
+      - tap: true
+      - focus_on: {role: button, name: CX 운영 매니저 지원하기}

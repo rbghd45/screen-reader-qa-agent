@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+reports/artifacts/
+reports/test-report.html
+.venv/
+reports/screen_reader/*.gif

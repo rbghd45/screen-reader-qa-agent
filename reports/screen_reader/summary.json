@@ -1,0 +1,60 @@
+{
+  "axe_blocking": {
+    "before": 0,
+    "after": 0
+  },
+  "tasks": [
+    {
+      "id": "SR-01",
+      "title": "검색해서 원하는 공고에 지원하기",
+      "before": {
+        "passed": true,
+        "swipes": 18
+      },
+      "after": {
+        "passed": true,
+        "swipes": 18
+      },
+      "budget": 25
+    },
+    {
+      "id": "SR-02",
+      "title": "공고 두 개에 연달아 지원하기 (지원 직후 다음 공고로 이동)",
+      "before": {
+        "passed": false,
+        "swipes": 36
+      },
+      "after": {
+        "passed": true,
+        "swipes": 25
+      },
+      "budget": 30
+    },
+    {
+      "id": "SR-03",
+      "title": "관심 공고로 저장하기",
+      "before": {
+        "passed": false,
+        "swipes": 43
+      },
+      "after": {
+        "passed": true,
+        "swipes": 20
+      },
+      "budget": 25
+    },
+    {
+      "id": "SR-04",
+      "title": "지원 창을 열었다가 닫기",
+      "before": {
+        "passed": false,
+        "swipes": 40
+      },
+      "after": {
+        "passed": true,
+        "swipes": 37
+      },
+      "budget": 45
+    }
+  ]
+}

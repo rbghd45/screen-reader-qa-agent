@@ -1,0 +1,10 @@
+[
+  {"id": 1, "title": "웹/앱 QA 엔지니어", "company": "온담커머스", "category": "QA", "location": "서울 강남구", "career": "경력 3년 이상"},
+  {"id": 2, "title": "SW 테스트 엔지니어 (모바일)", "company": "브릿지모빌리티", "category": "QA", "location": "서울 성동구", "career": "경력 2년 이상"},
+  {"id": 3, "title": "AI 서비스 QA", "company": "누리랩스", "category": "QA", "location": "서울 서초구", "career": "경력 3~6년"},
+  {"id": 4, "title": "디바이스 펌웨어 검증", "company": "하이퍼디바이스", "category": "QA", "location": "경기 성남시", "career": "경력 2년 이상"},
+  {"id": 5, "title": "CX 운영 매니저", "company": "온담커머스", "category": "CS", "location": "서울 강남구", "career": "경력 3년 이상"},
+  {"id": 6, "title": "VOC 분석 담당자", "company": "그린텔레콤", "category": "CS", "location": "서울 마포구", "career": "경력 1년 이상"},
+  {"id": 7, "title": "글로벌 고객지원 (영어)", "company": "브릿지모빌리티", "category": "CS", "location": "서울 성동구", "career": "경력 2년 이상"},
+  {"id": 8, "title": "서비스 기획자", "company": "누리랩스", "category": "PM", "location": "서울 서초구", "career": "경력 4년 이상"}
+]

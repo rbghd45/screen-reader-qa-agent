@@ -1,0 +1,40 @@
+name: Media
+
+# README의 스크린샷, 스크린리더 데모 GIF, VOC 차트를 코드로 다시 만들어 커밋한다.
+on:
+  push:
+    branches: [main]
+    paths: ["demo_app/**", "sr_agent/**", "tools/**", "pages/**", ".github/workflows/media.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  media:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-cjk ffmpeg
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Build images and GIFs
+        run: python -m tools.make_media
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f docs/images reports/voc
+          git diff --cached --quiet || git commit -m "Update README media [skip ci]"
+          git push

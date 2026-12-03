@@ -1,0 +1,40 @@
+name: QA
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Run tests (E2E, API, 접근성, 스크린리더 과제, 도구)
+        run: pytest --html=reports/test-report.html --self-contained-html
+
+      - name: Screen reader task report (수정 전/후 비교)
+        if: always()
+        run: python -m sr_agent.run
+
+      - name: Build VOC weekly report
+        if: always()
+        run: python -m tools.voc_report.voc_report --out reports/voc
+
+      - name: Upload reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-reports
+          path: reports/
